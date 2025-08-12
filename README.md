@@ -145,8 +145,8 @@ She understands natural language and can:
 
 1. **Clone and Setup**
    ```bash
-   git clone https://github.com/arhansuba/meme-agent.git
-   cd meme-agent
+   git clone https://github.com/leodev007/Solana-AI-Agent.git
+   cd Solana-AI-Agent
    ```
 
 2. **Install Dependencies**
